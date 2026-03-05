@@ -1,5 +1,5 @@
-import AdAnalyzer from './components/AdAnalyzer'
+import RugbyBetting from './components/RugbyBetting'
 
 export default function App() {
-  return <AdAnalyzer />
+  return <RugbyBetting />
 }

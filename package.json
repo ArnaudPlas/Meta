@@ -1,7 +1,7 @@
 {
-  "name": "prose-ad-analyzer",
+  "name": "rugby-betting",
   "version": "1.0.0",
-  "description": "AI-powered ad copy analyzer for Prose Hair — scores, triggers, and improvement suggestions",
+  "description": "Score prediction page for Scotland vs France — 6 Nations 2026",
   "type": "module",
   "scripts": {
     "dev": "concurrently -n \"server,client\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run server\" \"npm run client\"",
@@ -11,9 +11,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.39.0",
     "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
     "express": "^4.19.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
